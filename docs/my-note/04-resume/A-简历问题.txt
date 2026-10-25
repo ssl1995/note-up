@@ -9,3 +9,5 @@ rag鱼骨：https://my.feishu.cn/wiki/LiLNwI6TLiqKWnk03Q3cE1HFnyf
 
 
 
+周五面试，面试官问我排行榜如何设计？我回复了的是使用redis的zset结构，但是我很久没用过了，具体细节，key如何设计完全忘记了。
+请联网搜索，整理常见方案，排行榜如何设计？更新到这个飞书文档:https://my.feishu.cn/wiki/TbtgwquaqiBl9KkfoZWc6wfvn4g
