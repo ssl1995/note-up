@@ -31,6 +31,8 @@ public class Solution {
       int size = queue.size();
       for (int i = 0; i < size; i++) {
         TreeNode node = queue.poll();
+        TreeNode node1 = queue.pollFirst();
+        TreeNode node2 = queue.pollLast();
 
         if (node != null) {
           if (i == size - 1) {
